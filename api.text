@@ -1,0 +1,27 @@
+SIP Tracker and Portfolio Valuation System
+
+This project is developed to manage SIP investments and investor portfolios. The system allows investors to register SIPs, invest in mutual funds, process SIP installments, and track holdings and net worth.
+
+Modules Included
+
+- Investor Management
+- Mutual Fund Management
+- SIP Management
+- Portfolio Valuation
+
+Technologies Used
+
+- Node.js
+- Express.js
+- PostgreSQL
+- Supabase
+- Postman
+
+Features Implemented
+
+- Investor APIs
+- Fund APIs
+- SIP APIs
+- Transaction Handling
+- Trigger and Log Tables
+- Portfolio Valuation APIs
